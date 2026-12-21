@@ -5,7 +5,8 @@
   "type": "module",
   "description": "轻量级健身动作查询工具 · 按肌群/器械/类型快速检索",
   "scripts": {
-    "build": "tsc --noEmit && node tools/build.mjs",
+    "build": "tsc --noEmit && node tools/build.mjs && node tools/verify.mjs",
+    "verify": "node tools/verify.mjs",
     "typecheck": "tsc --noEmit",
     "preview": "node tools/serve.mjs",
     "data": "node -e \"console.log('数据处理见 tools/*.py，需 Python 3.13')\""

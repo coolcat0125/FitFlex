@@ -1,6 +1,6 @@
 # FitFlex · 健身工具箱
 
-**1324 个健身动作的离线查询工具 + 训练计划 + 最大肌力估算。** 手机优先，首屏 25.6 KB（gzip），装上后断网也能用。
+**1324 个健身动作的离线查询工具 + 训练计划 + 最大肌力估算。** 手机优先，首屏 27.4 KB（gzip），装上后断网也能用。
 
 <p align="center">
   <img src="docs/screenshots/01-exercises.png" width="200" alt="动作库" />
@@ -8,8 +8,8 @@
   <img src="docs/screenshots/03-onerm.png" width="200" alt="1RM 估算" />
 </p>
 
-**在线体验**：<https://a68d1ab7fcaa43a18a747d860798887d.sg.agentos-app.run>
-（手机打开 → 停留约 10 秒完成缓存 → 「我的」页显示「离线已就绪」→ 之后可断网使用）
+**在线体验**：<https://coolcat0125.github.io/FitFlex/>
+（GitHub Pages 托管；手机打开 → 停留约 10 秒完成缓存 → 「我的」页显示「离线已就绪」→ 之后可断网使用）
 
 ---
 
@@ -88,9 +88,9 @@
 ### 体积
 
 ```
-JS   59.4 KB  (gzip 19.4 KB)
-CSS  33.2 KB  (gzip  6.2 KB)
-首屏关键体积  25.6 KB gzip
+JS   64.0 KB  (gzip 20.5 KB)
+CSS  37.6 KB  (gzip  6.9 KB)
+首屏关键体积  27.4 KB gzip
 离线缓存总量  ~1.6 MB
 ```
 
