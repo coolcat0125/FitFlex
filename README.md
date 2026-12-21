@@ -241,3 +241,15 @@ Service Worker 的预缓存清单由构建时注入（`public/sw.js` 里的 `__P
 - 内网 http 访问时 Service Worker 不注册（非安全上下文），离线与「安装到桌面」不可用，
   需要 HTTPS 或 localhost
 - 详情分片预热约需 10 秒（1.6 MB），期间功能可用但尚未完全离线
+
+---
+
+## 发布（GitHub Pages）
+
+- 页面地址：<https://coolcat0125.github.io/FitFlex/>，托管源为 `gh-pages` 分支根目录（Pages 设置：Source = Deploy from a branch → `gh-pages` / `/`）
+- `main` 每次推送由 CI 执行 `npm run build`（含 `tools/verify.mjs` 数据完整性与首屏体积校验）
+- 重新发布：本地 `npm run build` 后，把 `dist/` 全部内容（含 `.nojekyll`）推到 `gh-pages` 分支
+
+## 第三方声明
+
+见 [NOTICE](NOTICE)：动作数据来自 hasaneyldrm/exercises-dataset（MIT），图片与动画 © Gym visual 且不随仓库分发。
